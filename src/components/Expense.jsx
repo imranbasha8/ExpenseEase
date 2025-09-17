@@ -21,6 +21,7 @@ const Expense = ({ allExpenses, setAllExpenses, saveToLS, setExpense }) => {
   const handleDelete = (e, expenseid) => {
     const newExpenses = allExpenses.filter((expense) => expense.id !== expenseid)
     setAllExpenses(newExpenses)
+    setFilteredExpenses(newExpenses)
     saveToLS(newExpenses)
   }
 
